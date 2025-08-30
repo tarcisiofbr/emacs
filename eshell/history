@@ -1,0 +1,21 @@
+ls
+l
+l
+ls -lh
+cd 1_organizacao/
+ls 
+emacs 0_entrada.md 
+emacs -nw 0_entrada.md 
+ls
+cat 0_entrada.md 
+emacs 0_entrada.md 
+exit
+ssh lgf
+exit
+cd ~/.emacs.d/
+git init
+git branch -m main
+git branch -M main
+git remote add origin https://github.com/tarcisiofbr/emacs.git
+git push -u origin main
+exit
